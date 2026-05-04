@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario QR</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+<h2>Formulario de Contacto</h2>
+
+<input id="nombre" placeholder="Nombre">
+<input id="telefono" placeholder="Teléfono">
+<input id="email" placeholder="Email">
+
+<button onclick="generarQR()">Generar QR</button>
+
+<div id="qrcode"></div>
+
+//api del QR
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
